@@ -1,0 +1,94 @@
+### Portfolio API — CRUD requests
+### Thunder Client / VS Code REST Client
+
+@base = http://localhost:3000
+
+### USER
+
+GET {{base}}/api/user
+
+###
+PATCH {{base}}/api/user
+Content-Type: application/json
+
+{
+  "location": "თბილისი"
+}
+
+###
+PUT {{base}}/api/user
+Content-Type: application/json
+
+{
+  "name": "ანდრია ურუმაშვილი",
+  "role": "Junior Web Developer"
+}
+
+###
+DELETE {{base}}/api/user
+
+### PROJECTS
+
+GET {{base}}/api/projects
+
+###
+GET {{base}}/api/projects/1
+
+###
+POST {{base}}/api/projects
+Content-Type: application/json
+
+{
+  "title": "ახალი პროექტი",
+  "description": "აღწერა",
+  "stack": ["React", "Tailwind CSS"]
+}
+
+###
+PUT {{base}}/api/projects/1
+Content-Type: application/json
+
+{
+  "title": "სრულად რედაქტირებული",
+  "description": "ახალი აღწერა",
+  "stack": ["HTML5"]
+}
+
+###
+PATCH {{base}}/api/projects/1
+Content-Type: application/json
+
+{
+  "description": "მხოლოდ აღწერა შეიცვალა"
+}
+
+###
+DELETE {{base}}/api/projects/1
+
+### SKILLS
+
+GET {{base}}/api/skills
+
+###
+GET {{base}}/api/skills?category=backend
+
+###
+POST {{base}}/api/skills
+Content-Type: application/json
+
+{
+  "name": "Express.js",
+  "level": "სწავლის პროცესში",
+  "category": "backend"
+}
+
+###
+PATCH {{base}}/api/skills/1
+Content-Type: application/json
+
+{
+  "level": "მოწინავე"
+}
+
+###
+DELETE {{base}}/api/skills/1
